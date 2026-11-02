@@ -1,15 +1,13 @@
 {
-  "version": "3.3.5",
-  "dmg_url": "https://github.com/ogunpig/ccv/releases/download/v3.3.5/Claude.Code.Visual.dmg",
+  "version": "3.3.6",
+  "dmg_url": "https://github.com/ogunpig/ccv/releases/download/v3.3.6/Claude.Code.Visual.dmg",
   "mac": {
-    "url": "https://github.com/ogunpig/ccv/releases/download/v3.3.5/Claude.Code.Visual.dmg",
-    "sha256": "6751dbd0c30783dec8ddb40a6a14e77d767fb6aed094c2523f9d8adcff1766ff"
+    "url": "https://github.com/ogunpig/ccv/releases/download/v3.3.6/Claude.Code.Visual.dmg",
+    "sha256": "3ae2d3852f92fb9a38a3a42106e8ed272f18562155f057fccaf74271bd8aced6"
   },
   "notes": [
-    "Meet Choco, a new pet — an A-grade toy poodle built from a request by the MVP of Season 14's winning faction.",
-    "Fixed: the usage bar at the top switched to “Login required” even though you were still signed in — it showed up most often after leaving the app on overnight or opening it in the morning.",
-    "Fixed: the task name on each card was cut off after two or three letters — space is no longer held back for hidden buttons, so much more of the name shows.",
-    "Fixed: on the Mac app, cards didn't continue even with “Auto-continue when the limit resets” turned on."
+    "Meet Kkachi, a new pet — an A-grade chihuahua built from a request by the MVP of Season 15's winning faction.",
+    "Fixed: a card could stay stuck on Running after it had actually stopped, so you couldn't reply to it — interrupted cards now clear up on their own within a minute, and you can pick up the same conversation."
   ],
-  "date": "2026-10-22"
+  "date": "2026-11-02"
 }
