@@ -1,13 +1,14 @@
 {
-  "version": "3.3.6",
-  "dmg_url": "https://github.com/ogunpig/ccv/releases/download/v3.3.6/Claude.Code.Visual.dmg",
+  "version": "3.3.7",
+  "dmg_url": "https://github.com/ogunpig/ccv/releases/download/v3.3.7/Claude.Code.Visual.dmg",
   "mac": {
-    "url": "https://github.com/ogunpig/ccv/releases/download/v3.3.6/Claude.Code.Visual.dmg",
-    "sha256": "3ae2d3852f92fb9a38a3a42106e8ed272f18562155f057fccaf74271bd8aced6"
+    "url": "https://github.com/ogunpig/ccv/releases/download/v3.3.7/Claude.Code.Visual.dmg",
+    "sha256": "98e3181d255a48bafbf47cd2b02fc539a737caec60fc6caeeaf69fc364d967b9"
   },
   "notes": [
-    "Meet Kkachi, a new pet — an A-grade chihuahua built from a request by the MVP of Season 15's winning faction.",
-    "Fixed: a card could stay stuck on Running after it had actually stopped, so you couldn't reply to it — interrupted cards now clear up on their own within a minute, and you can pick up the same conversation."
+    "Four new pets: Jangmi, Albatross, Hazard and OB — built from requests by the MVPs of the winning factions in World Seasons 16, 18, 19 and 20. Albatross is SS-grade.",
+    "Fixed: opening the temporary remote-access address showed only a blank page or an empty error — this happened on PCs that had used Cloudflare Tunnel directly before.",
+    "Fixed: about a minute after a card started, it could jump to “The task was interrupted” even though it was still working — this happened when the app was running twice."
   ],
-  "date": "2026-11-02"
+  "date": "2026-12-07"
 }
