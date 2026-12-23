@@ -1,14 +1,18 @@
 {
-  "version": "3.3.7",
-  "dmg_url": "https://github.com/ogunpig/ccv/releases/download/v3.3.7/Claude.Code.Visual.dmg",
+  "version": "3.3.8",
+  "dmg_url": "https://github.com/ogunpig/ccv/releases/download/v3.3.8/Claude.Code.Visual.dmg",
   "mac": {
-    "url": "https://github.com/ogunpig/ccv/releases/download/v3.3.7/Claude.Code.Visual.dmg",
-    "sha256": "98e3181d255a48bafbf47cd2b02fc539a737caec60fc6caeeaf69fc364d967b9"
+    "url": "https://github.com/ogunpig/ccv/releases/download/v3.3.8/Claude.Code.Visual.dmg",
+    "sha256": "8d89608efdb45bf4698500e600e98a736aafee88abb24a41b184a3ed1394670c"
   },
   "notes": [
-    "Four new pets: Jangmi, Albatross, Hazard and OB — built from requests by the MVPs of the winning factions in World Seasons 16, 18, 19 and 20. Albatross is SS-grade.",
-    "Fixed: opening the temporary remote-access address showed only a blank page or an empty error — this happened on PCs that had used Cloudflare Tunnel directly before.",
-    "Fixed: about a minute after a card started, it could jump to “The task was interrupted” even though it was still working — this happened when the app was running twice."
+    "New for people with several accounts: “Share memory across accounts”. Turn it on at the bottom of the account switcher and every account uses the main account's memory. It is off by default.",
+    "Fixed: after switching to another account and continuing a card, the conversation in between was forgotten.",
+    "Fixed: with the latest Codex, work given to a “ChatGPT agent” was handled by Claude instead of GPT.",
+    "Fixed: when a background command finished late, the original answer or question disappeared and the card moved to done.",
+    "Fixed: each time you continued a card, its earlier cost was added again — amounts already saved on cards stay as they are.",
+    "Fixed: a card could run one more time by itself even though no work was left.",
+    "Conversations are no longer compacted so early when you come back to a card — the limit went from 15 minutes to up to 1 hour, so more of the earlier details are kept."
   ],
-  "date": "2026-12-07"
+  "date": "2026-12-23"
 }
